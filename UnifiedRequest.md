@@ -9,8 +9,8 @@
 ```
 
 其他下单方法
-`appendApp()`
-`appendNative(String product_id)`
-`appendJsApi(String openid)`
-`appendMWeb(BaseSceneInfo sceneInfo)`
+* `appendApp()` App下单
+* `appendNative(String product_id)` 二维码下单
+* `appendJsApi(String openid)` 公众号,小程序下单
+* `appendMWeb(BaseSceneInfo sceneInfo)` h5下单
 
