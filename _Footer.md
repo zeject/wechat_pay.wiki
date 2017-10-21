@@ -1,10 +1,4 @@
-
-
-调用退款业务逻辑
-RefundRequest
-
-被扫支付
-ScanPayRequest
+[被扫支付 ScanPayRequest](ScanPayRequest)
 
 统一下单
 UnifiedRequest
@@ -15,14 +9,14 @@ CloseOrderRequest
 对账单下载
 DownloadBillRequest
 
-发送裂变红包
-GroupRedPackRequest
-
 支付API异步返回
 NotifyRequest
 
 进行一次支付订单查询操作
 OrderQueryRequest
+
+调用退款业务逻辑
+RefundRequest
 
 企业付款查询
 PromotionTransfersInfoRequest
@@ -44,3 +38,6 @@ RedPackInfoRequest
 
 发送普通红包
 RedPackRequest
+
+发送裂变红包
+GroupRedPackRequest
