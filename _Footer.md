@@ -1,5 +1,4 @@
-退款查询
-RefundQueryRequest
+
 
 调用退款业务逻辑
 RefundRequest
