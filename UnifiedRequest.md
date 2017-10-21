@@ -1,3 +1,4 @@
+### 网页生成二维码下单
 ```
  UnifiedRequest request = new UnifiedRequest();
 
@@ -6,3 +7,10 @@
  UnifiedResData unifiedResData = request.run(unifiedReqData);
  System.out.println(JSON.toJSONString(unifiedResData));
 ```
+
+其他下单方法
+`appendApp()`
+`appendNative(String product_id)`
+`appendJsApi(String openid)`
+`appendMWeb(BaseSceneInfo sceneInfo)`
+
